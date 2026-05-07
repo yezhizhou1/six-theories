@@ -1,2 +1,15 @@
-# six-theories
-Six Theories | 六论 - An open-source cognitive framework for systematic analysis, aimed at fostering first-principles thinking in natural philosophy. CC0 licensed. Welcome to use, discuss, and collaborate.
+
+## 🤝 如何参与
+我们欢迎任何形式的参与！
+*   **使用与反馈**：直接用于您的问题分析，并在 [议题 (Issues)](https://github.com/yezhizhou1/six-theories/issues) 中分享体验或提出疑问。
+*   **贡献案例**：如果您有优秀的分析案例，欢迎提交 **拉取请求 (Pull Request)**。
+*   **传播**：如果您认为此框架有价值，请向需要它的朋友推荐。
+
+## 🔗 关联链接
+*   **深度讨论与最新文章**：请访问我的知乎文章 **[《六论认知体系：一个结构化的认知增强系统》](https://zhuanlan.zhihu.com/p/2035348124445749599)**。
+
+## 📄 许可证
+版权所有 (c) 2026 叶之舟。本项目采用 **MIT 许可证** - 详情请见 [LICENSE](LICENSE) 文件。
+
+---
+> 思想的价值在于运用与演化。如果您用它解决了有趣的问题，这本身就是对它的最佳发展。
